@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "shulkerfeeder",
+  "version": "${version}",
+  "name": "Shulker Feeder",
+  "description": "Hoppers that feed a chest store incoming items inside Shulker Boxes kept in that chest. Items stay in the Shulker Boxes as items; nothing extra is placed in the world.",
+  "icon": "assets/shulkerfeeder/icon.png",
+  "environment": "*",
+  "mixins": [
+    "shulkerfeeder.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "${minecraft_version}",
+    "java": ">=17"
+  }
+}

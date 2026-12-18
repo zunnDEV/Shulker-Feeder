@@ -1,0 +1,25 @@
+{
+  "slug": "shulker-feeder",
+  "title": "Shulker Feeder",
+  "description": "Hoppers that feed a chest put their items straight into Shulker Box items stored in that chest. No new blocks, items, menus, or commands.",
+  "body": "# Shulker Feeder\n\nShulker Feeder changes how hoppers interact with chests containing Shulker Boxes. Instead of putting items directly into the chest slots, hoppers can send them into the Shulker Boxes stored inside.\n\nThe Shulker Boxes stay as normal items in the chest. They are never placed, opened, or removed.\n\n## How to use\n\n1. Place a chest.\n2. Put a hopper above it, pointing down.\n3. Place one or more Shulker Boxes inside the chest.\n4. Send items through the hopper.\n\nThat's it. No redstone or extra setup required.\n\n## Features\n\n- Supports multiple Shulker Boxes in the same chest.\n- Fills boxes in chest slot order, moving to the next one when needed.\n- Merges items with existing stacks whenever possible.\n- Preserves existing Shulker Box contents, names, and other item data.\n- Sends leftover items to normal chest slots when a Shulker Box cannot hold the full stack.\n- Works even when all normal chest slots are full, as long as a Shulker Box has space.\n- Supports both single and double chests.\n\n## Limitations\n\n- Only works with regular hoppers and chests.\n- Does not pull items out of Shulker Boxes.\n- Does not support nested Shulker Boxes or modded Shulker Box variants.\n- Does not add sorting, configuration menus, commands, or new items.\n\n## Multiplayer\n\nShulker Feeder works in singleplayer and multiplayer. Since item handling happens on the server, multiplayer servers need to install the mod. Players do not need it on their clients.\n",
+  "project_type": "mod",
+  "categories": [
+    "storage",
+    "management",
+    "utility"
+  ],
+  "additional_categories": [],
+  "client_side": "optional",
+  "server_side": "required",
+  "license_id": "MIT",
+  "license_url": null,
+  "issues_url": "https://github.com/zunnDEV/Shulker-Feeder/issues",
+  "source_url": "https://github.com/zunnDEV/Shulker-Feeder",
+  "wiki_url": null,
+  "discord_url": null,
+  "donation_urls": [],
+  "is_draft": true,
+  "initial_versions": [],
+  "gallery_items": []
+}

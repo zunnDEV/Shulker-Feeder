@@ -1,0 +1,22 @@
+.gradle/
+build/
+*/build/
+*/*/build/
+run/
+*/*/run/
+versions/*/run/
+*.log
+.idea/
+*.iml
+.vscode/
+.DS_Store
+
+# Local output and hosting folders
+dist/
+web-serve/
+web-serve.url
+
+# Local publisher state and tokens
+modrinth/.project_id
+modrinth/.token
+*.token

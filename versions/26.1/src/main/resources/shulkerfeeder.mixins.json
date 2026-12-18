@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.shulkerfeeder.v26_1.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CompoundContainerAccessor",
+    "HopperBlockEntityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
