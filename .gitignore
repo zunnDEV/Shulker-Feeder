@@ -16,7 +16,5 @@ dist/
 web-serve/
 web-serve.url
 
-# Local publisher state and tokens
-modrinth/.project_id
-modrinth/.token
+# Local tokens
 *.token

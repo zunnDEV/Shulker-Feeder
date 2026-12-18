@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="modrinth/icon.png" alt="Shulker Feeder icon" width="140">
+  <img src="assets/icon.png" alt="Shulker Feeder icon" width="140">
   <h1>Shulker Feeder</h1>
   <p>A Fabric mod for Minecraft Java Edition that lets hoppers pack items into Shulker Boxes stored inside chests.</p>
 
@@ -80,7 +80,6 @@ common/                  Shared pure Java packing rules and JUnit tests
 versions/<mc-version>/   One independently buildable Fabric module per target
 scripts/                 Headless RCON in-game test scripts
 docs/                    Architecture notes and per-version test results
-modrinth/                Modrinth project metadata, gallery, and publisher
 ```
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the hook design and [docs/TESTING.md](docs/TESTING.md) for the full test record.
